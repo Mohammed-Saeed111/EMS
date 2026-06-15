@@ -1,22 +1,21 @@
-import User from './models/User.js'
-import bcrypt from "bcrypt"
-import connectToDatabase from "./db/db.js"
+import User from './models/user.js';
+import bcrypt from 'bcrypt';
+import connectToDatabase from './db/db.js';
 
 const userRegister = async () => {
-    connectToDatabase()
-
+    connectToDatabase();
     try {
-        const hashedPassword = await bcrypt.hash("admin", 10)
+        const hashPassword = await bcrypt.hash("admin", 10);
         const newUser = new User({
-            name: "Admin",
+            name: "admin",
             email: "admin@gmail.com",
-            password: hashedPassword,
+            password: hashPassword,
             role: "admin"
-        })
-        await newUser.save()
-    } catch(error) {
-        console.log(error)
+        });
+        await newUser.save();
+    } catch (error) {
+        console.log(error);
     }
-}
+};
 
 userRegister();
