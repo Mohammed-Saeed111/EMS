@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import { FaTachometerAlt, FaUsers, FaBuilding, FaCalendarAlt, FaMoneyBillWave, FaCog } from 'react-icons/fa'; 
+import { FaTachometerAlt, FaUsers, FaBuilding } from 'react-icons/fa';
 
 const AdminSidebar = () => {
     return (

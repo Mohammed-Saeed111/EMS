@@ -1,6 +1,4 @@
-import React from 'react';
-// The hook used to access the user context, as described by the speaker 
-import { useAuth } from 'context'; 
+import useAuth from '../../context/useAuth.js';
 
 const Navbar = () => {
     // Extracting the user object to display the logged-in user's name

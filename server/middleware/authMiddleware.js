@@ -3,7 +3,8 @@ import User from '../models/user.js';
 
 const verifyUser = async (req, res, next) => {
     try {
-        const token = req.headers.authorization.split(' ')[16];
+        const authHeader = req.headers.authorization;
+        const token = authHeader ? authHeader.split(' ')[1] : null;
         if (!token) {
             return res.status(404).json({ success: false, error: "token not provided" });
         }

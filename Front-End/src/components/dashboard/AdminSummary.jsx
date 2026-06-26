@@ -1,5 +1,5 @@
-import React from 'react';
 import { FaUsers, FaBuilding, FaMoneyBillWave, FaFileAlt, FaCheck, FaHourglassHalf, FaTimes } from 'react-icons/fa';
+import SummaryCard from './SummaryCard';
 
 
 

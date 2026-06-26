@@ -1,27 +1,30 @@
-
 import { Outlet } from 'react-router-dom';
-import AdminSidebar from './AdminSidebar'; 
-import Navbar from './Navbar'; 
+import AdminSidebar from '../components/dashboard/AdminSidebar.jsx';
+import Navbar from '../components/dashboard/Navbar.jsx';
 
 const AdminDashboard = () => {
     return (
-        // Main container taking up the full screen height
-        <div className="flex bg-gray-100 h-screen"> 
+        <div className="flex h-screen bg-gray-100">
             
-            {/* The Sidebar is rendered on the left */}
-            <AdminSidebar /> 
+            {/* Sidebar */}
+            <AdminSidebar />
 
-            {/* Right side content area taking up the remaining space and pushed right by 64 units to account for the sidebar */}
-            <div className="flex-1 ml-64"> 
+            {/* Main Content */}
+            <div className="flex-1 flex flex-col ml-64">
                 
-                {/* The Navbar sits at the top of the main content area */}
-                <Navbar /> 
+                {/* Navbar */}
+                <div className="bg-white shadow">
+                    <Navbar />
+                </div>
 
-                {/* Outlet is used to dynamically render child routes */}
-                <Outlet /> 
+                {/* Page Content */}
+                <div className="p-6 overflow-auto flex-1">
+                    <Outlet />
+                </div>
+
             </div>
         </div>
     );
-}
+};
 
 export default AdminDashboard;

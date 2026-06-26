@@ -1,12 +1,7 @@
-import React from 'react';
+import DepartmentManagement from '../../pages/DepartmentManagement.jsx';
 
 const DepartmentList = () => {
-    return (
-        <div>
-            {/* The actual department management table/code will be built in the next video */}
-            Department List
-        </div>
-    );
+    return <DepartmentManagement />;
 }
 
 export default DepartmentList;

@@ -1,7 +1,5 @@
 import { Navigate } from 'react-router-dom';
-// The hook used to access user state (likely from AuthContext)
-import { useAuth } from 'context'; 
-
+import useAuth from '../context/useAuth.js';
 const PrivateRoutes = ({ children }) => {
     const { user, loading } = useAuth(); // [1, 2]
 
@@ -18,3 +16,5 @@ const PrivateRoutes = ({ children }) => {
         return <Navigate to="/login" />; // [5]
     }
 }
+
+export default PrivateRoutes;
